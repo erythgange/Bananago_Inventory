@@ -1,0 +1,7 @@
+# Copy this file to db.properties and enter your local MySQL credentials.
+db.jdbcUrl=jdbc:mysql://localhost:3306/bananago_inventory?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Manila
+db.username=root
+db.password=CHANGE_ME
+db.maximumPoolSize=10
+db.minimumIdle=2
+db.connectionTimeout=30000
