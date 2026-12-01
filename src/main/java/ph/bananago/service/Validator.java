@@ -55,4 +55,34 @@ final class Validator {
             throw new ServiceException("Please select a " + recordName + " first.");
         }
     }
+
+    /** Quantity in kg typed as text: a number greater than 0, at most 3 decimal places. */
+    static BigDecimal quantity(String value, String fieldName) throws ServiceException {
+        String trimmed = required(value, fieldName, 20);
+        BigDecimal amount;
+        try {
+            amount = new BigDecimal(trimmed);
+        } catch (NumberFormatException ex) {
+            throw new ServiceException(fieldName + " must be a number (example: 12.5).");
+        }
+        return positiveQuantity(amount, fieldName);
+    }
+
+    /** Quantity already parsed: greater than 0, at most 3 decimals, fits DECIMAL(12,3). */
+    static BigDecimal positiveQuantity(BigDecimal amount, String fieldName) throws ServiceException {
+        if (amount == null) {
+            throw new ServiceException(fieldName + " is required.");
+        }
+        if (amount.signum() <= 0) {
+            throw new ServiceException(fieldName + " must be greater than zero.");
+        }
+        if (amount.stripTrailingZeros().scale() > 3) {
+            throw new ServiceException(fieldName + " can have at most 3 decimal places.");
+        }
+        amount = amount.setScale(3);
+        if (amount.compareTo(new BigDecimal("999999999.999")) > 0) {
+            throw new ServiceException(fieldName + " is too large.");
+        }
+        return amount;
+    }
 }
