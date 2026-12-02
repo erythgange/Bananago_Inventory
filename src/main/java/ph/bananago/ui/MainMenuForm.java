@@ -29,7 +29,6 @@ public class MainMenuForm extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        lblTitle = new javax.swing.JLabel();
         btnProducts = new javax.swing.JButton();
         btnSuppliers = new javax.swing.JButton();
         btnEmployees = new javax.swing.JButton();
@@ -38,93 +37,162 @@ public class MainMenuForm extends javax.swing.JFrame {
         btnAdjustment = new javax.swing.JButton();
         btnReports = new javax.swing.JButton();
         btnExit = new javax.swing.JButton();
+        jPanel2 = new javax.swing.JPanel();
+        lblTitle = new javax.swing.JLabel();
+        jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jPanel1.setBackground(new java.awt.Color(252, 241, 230));
 
-        lblTitle.setBackground(new java.awt.Color(0, 0, 0));
-        lblTitle.setForeground(new java.awt.Color(0, 0, 0));
-        lblTitle.setText("BananaGO Inventory System");
-
+        btnProducts.setBackground(new java.awt.Color(255, 255, 255));
+        btnProducts.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnProducts.setForeground(new java.awt.Color(0, 0, 0));
         btnProducts.setText("Product Registry");
+        btnProducts.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnProducts.addActionListener(this::btnProductsActionPerformed);
 
+        btnSuppliers.setBackground(new java.awt.Color(255, 255, 255));
+        btnSuppliers.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnSuppliers.setForeground(new java.awt.Color(0, 0, 0));
         btnSuppliers.setText("Supplier Registry");
+        btnSuppliers.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnSuppliers.addActionListener(this::btnSuppliersActionPerformed);
 
+        btnEmployees.setBackground(new java.awt.Color(255, 255, 255));
+        btnEmployees.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnEmployees.setForeground(new java.awt.Color(0, 0, 0));
         btnEmployees.setText("Employee Registry");
+        btnEmployees.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnEmployees.addActionListener(this::btnEmployeesActionPerformed);
 
+        btnReceiving.setBackground(new java.awt.Color(255, 255, 255));
+        btnReceiving.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnReceiving.setForeground(new java.awt.Color(0, 0, 0));
         btnReceiving.setText("Goods Receiving");
+        btnReceiving.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnReceiving.addActionListener(this::btnReceivingActionPerformed);
 
+        btnIssuance.setBackground(new java.awt.Color(255, 255, 255));
+        btnIssuance.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnIssuance.setForeground(new java.awt.Color(0, 0, 0));
         btnIssuance.setText("Stock Issuance");
+        btnIssuance.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnIssuance.addActionListener(this::btnIssuanceActionPerformed);
 
+        btnAdjustment.setBackground(new java.awt.Color(255, 255, 255));
+        btnAdjustment.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnAdjustment.setForeground(new java.awt.Color(0, 0, 0));
         btnAdjustment.setText("Stock Adjustment");
+        btnAdjustment.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnAdjustment.addActionListener(this::btnAdjustmentActionPerformed);
 
+        btnReports.setBackground(new java.awt.Color(255, 255, 255));
+        btnReports.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnReports.setForeground(new java.awt.Color(0, 0, 0));
         btnReports.setText("Reports");
+        btnReports.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(0, 0, 0), 2, true));
         btnReports.addActionListener(this::btnReportsActionPerformed);
 
+        btnExit.setBackground(new java.awt.Color(255, 255, 255));
+        btnExit.setFont(new java.awt.Font("Poppins", 1, 24)); // NOI18N
+        btnExit.setForeground(new java.awt.Color(102, 0, 0));
         btnExit.setText("Exit");
+        btnExit.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(51, 0, 0), 5, true));
         btnExit.addActionListener(this::btnExitActionPerformed);
+
+        jPanel2.setBackground(new java.awt.Color(255, 153, 0));
+
+        lblTitle.setBackground(new java.awt.Color(0, 0, 0));
+        lblTitle.setFont(new java.awt.Font("Poppins SemiBold", 0, 24)); // NOI18N
+        lblTitle.setForeground(new java.awt.Color(0, 0, 0));
+        lblTitle.setText("BananaGO Inventory System Dashboard");
+
+        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
+        jPanel2.setLayout(jPanel2Layout);
+        jPanel2Layout.setHorizontalGroup(
+            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel2Layout.createSequentialGroup()
+                .addGap(120, 120, 120)
+                .addComponent(lblTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 506, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        jPanel2Layout.setVerticalGroup(
+            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(lblTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 36, Short.MAX_VALUE)
+        );
+
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/ph/bananago/ui/bananaGO 1.png"))); // NOI18N
+        jLabel1.setPreferredSize(new java.awt.Dimension(246, 178));
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addContainerGap()
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(lblTitle)
-                    .addComponent(btnProducts)
-                    .addComponent(btnSuppliers)
-                    .addComponent(btnEmployees)
-                    .addComponent(btnReceiving)
-                    .addComponent(btnIssuance)
-                    .addComponent(btnAdjustment)
-                    .addComponent(btnReports)
-                    .addComponent(btnExit))
-                .addContainerGap(748, Short.MAX_VALUE))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(84, 84, 84)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                            .addComponent(btnEmployees)
+                            .addComponent(btnSuppliers)
+                            .addComponent(btnProducts))
+                        .addGap(76, 76, 76)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.CENTER)
+                            .addComponent(btnAdjustment)
+                            .addComponent(btnReports)
+                            .addComponent(btnIssuance)
+                            .addComponent(btnReceiving)))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(247, 247, 247)
+                        .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(242, 242, 242)
+                        .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 245, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(94, Short.MAX_VALUE))
         );
 
-        jPanel1Layout.linkSize(javax.swing.SwingConstants.HORIZONTAL, new java.awt.Component[] {btnAdjustment, btnEmployees, btnIssuance, btnProducts, btnReceiving, btnReports, btnSuppliers});
+        jPanel1Layout.linkSize(javax.swing.SwingConstants.HORIZONTAL, new java.awt.Component[] {btnAdjustment, btnEmployees, btnExit, btnIssuance, btnProducts, btnReceiving, btnReports, btnSuppliers});
 
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(lblTitle)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnProducts)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnSuppliers)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnEmployees)
-                .addGap(37, 37, 37)
-                .addComponent(btnReceiving)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnIssuance)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnAdjustment)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(btnReports)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 246, Short.MAX_VALUE)
-                .addComponent(btnExit)
-                .addContainerGap())
+                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 50, Short.MAX_VALUE)
+                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(26, 26, 26)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addComponent(btnProducts, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnSuppliers)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnEmployees))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addComponent(btnReceiving)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnIssuance)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnAdjustment)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnReports)))
+                .addGap(38, 38, 38)
+                .addComponent(btnExit, javax.swing.GroupLayout.PREFERRED_SIZE, 95, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(26, 26, 26))
         );
+
+        jPanel1Layout.linkSize(javax.swing.SwingConstants.VERTICAL, new java.awt.Component[] {btnAdjustment, btnEmployees, btnExit, btnIssuance, btnProducts, btnReceiving, btnReports, btnSuppliers});
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
 
         pack();
@@ -196,7 +264,9 @@ public class MainMenuForm extends javax.swing.JFrame {
     private javax.swing.JButton btnReceiving;
     private javax.swing.JButton btnReports;
     private javax.swing.JButton btnSuppliers;
+    private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanel2;
     private javax.swing.JLabel lblTitle;
     // End of variables declaration//GEN-END:variables
 }

@@ -75,7 +75,6 @@ public class ReportForm extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        lblTitle = new javax.swing.JLabel();
         lblDate = new javax.swing.JLabel();
         cboReport = new javax.swing.JComboBox<>();
         txtFrom = new javax.swing.JTextField();
@@ -88,45 +87,68 @@ public class ReportForm extends javax.swing.JFrame {
         ScrollPane = new javax.swing.JScrollPane();
         tblReport = new javax.swing.JTable();
         lblRowCount = new javax.swing.JLabel();
+        jPanel3 = new javax.swing.JPanel();
+        btnClose = new javax.swing.JButton();
+        lblTitle = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
         jPanel1.setBackground(new java.awt.Color(252, 241, 230));
 
-        lblTitle.setBackground(new java.awt.Color(0, 0, 0));
-        lblTitle.setForeground(new java.awt.Color(0, 0, 0));
-        lblTitle.setText("Inventory Reports");
-
         lblDate.setBackground(new java.awt.Color(0, 0, 0));
+        lblDate.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
         lblDate.setForeground(new java.awt.Color(0, 0, 0));
-        lblDate.setText("From (yyyy-mm-dd), To:");
+        lblDate.setText("From / To (yyyy-mm-dd).");
 
+        cboReport.setBackground(new java.awt.Color(255, 255, 255));
+        cboReport.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        cboReport.setForeground(new java.awt.Color(0, 0, 0));
         cboReport.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Goods Receiving Report", "Stock Issuance Report", "Stock Adjustment Report", "Stock on-Hand Summary", "Stock Card" }));
         cboReport.addActionListener(this::cboReportActionPerformed);
 
+        txtFrom.setBackground(new java.awt.Color(255, 255, 255));
+        txtFrom.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        txtFrom.setForeground(new java.awt.Color(0, 0, 0));
         txtFrom.setText("From");
         txtFrom.addActionListener(this::txtFromActionPerformed);
 
+        txtTo.setBackground(new java.awt.Color(255, 255, 255));
+        txtTo.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        txtTo.setForeground(new java.awt.Color(0, 0, 0));
         txtTo.setText("To");
         txtTo.addActionListener(this::txtToActionPerformed);
 
         lblProduct.setBackground(new java.awt.Color(0, 0, 0));
+        lblProduct.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
         lblProduct.setForeground(new java.awt.Color(0, 0, 0));
         lblProduct.setText("Product");
 
         lblReport.setBackground(new java.awt.Color(0, 0, 0));
+        lblReport.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
         lblReport.setForeground(new java.awt.Color(0, 0, 0));
         lblReport.setText("Report");
 
+        cboProduct.setBackground(new java.awt.Color(255, 255, 255));
+        cboProduct.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        cboProduct.setForeground(new java.awt.Color(0, 0, 0));
         cboProduct.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         cboProduct.addActionListener(this::cboProductActionPerformed);
 
+        btnGenerate.setBackground(new java.awt.Color(255, 255, 255));
+        btnGenerate.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        btnGenerate.setForeground(new java.awt.Color(0, 0, 0));
         btnGenerate.setText("Generate Report");
         btnGenerate.addActionListener(this::btnGenerateActionPerformed);
 
+        btnClear.setBackground(new java.awt.Color(255, 255, 255));
+        btnClear.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        btnClear.setForeground(new java.awt.Color(0, 0, 0));
         btnClear.setText("Clear");
         btnClear.addActionListener(this::btnClearActionPerformed);
 
+        tblReport.setBackground(new java.awt.Color(255, 255, 255));
+        tblReport.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
+        tblReport.setForeground(new java.awt.Color(0, 0, 0));
         tblReport.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null},
@@ -141,8 +163,44 @@ public class ReportForm extends javax.swing.JFrame {
         ScrollPane.setViewportView(tblReport);
 
         lblRowCount.setBackground(new java.awt.Color(0, 0, 0));
+        lblRowCount.setFont(new java.awt.Font("Poppins", 0, 12)); // NOI18N
         lblRowCount.setForeground(new java.awt.Color(0, 0, 0));
         lblRowCount.setText("Row Count");
+
+        jPanel3.setBackground(new java.awt.Color(255, 153, 0));
+
+        btnClose.setBackground(new java.awt.Color(255, 204, 204));
+        btnClose.setFont(new java.awt.Font("Poppins", 1, 12)); // NOI18N
+        btnClose.setForeground(new java.awt.Color(51, 0, 0));
+        btnClose.setText("Close");
+        btnClose.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(51, 0, 0), 2));
+        btnClose.addActionListener(this::btnCloseActionPerformed);
+
+        lblTitle.setBackground(new java.awt.Color(0, 0, 0));
+        lblTitle.setFont(new java.awt.Font("Poppins SemiBold", 0, 24)); // NOI18N
+        lblTitle.setForeground(new java.awt.Color(0, 0, 0));
+        lblTitle.setText("Report Form");
+
+        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
+        jPanel3.setLayout(jPanel3Layout);
+        jPanel3Layout.setHorizontalGroup(
+            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addGap(12, 12, 12)
+                .addComponent(btnClose, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(lblTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 241, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        jPanel3Layout.setVerticalGroup(
+            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblTitle, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnClose, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
+        );
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -151,32 +209,38 @@ public class ReportForm extends javax.swing.JFrame {
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(lblTitle)
-                    .addComponent(cboReport, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblDate)
+                    .addComponent(cboReport, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnClear, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnGenerate, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(cboProduct, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(txtFrom, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(txtTo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addComponent(lblProduct)
-                    .addComponent(lblReport)
-                    .addComponent(cboProduct, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnGenerate)
-                    .addComponent(btnClear)
-                    .addComponent(lblRowCount))
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addComponent(txtFrom, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(txtTo, javax.swing.GroupLayout.PREFERRED_SIZE, 118, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(lblReport)
+                            .addComponent(lblDate)
+                            .addComponent(lblProduct))
+                        .addGap(0, 0, Short.MAX_VALUE))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(0, 0, Short.MAX_VALUE)
+                        .addComponent(lblRowCount)))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(ScrollPane, javax.swing.GroupLayout.PREFERRED_SIZE, 469, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
+            .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
+
+        jPanel1Layout.linkSize(javax.swing.SwingConstants.HORIZONTAL, new java.awt.Component[] {txtFrom, txtTo});
+
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addContainerGap()
+                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(ScrollPane, javax.swing.GroupLayout.DEFAULT_SIZE, 522, Short.MAX_VALUE)
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(lblTitle)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(lblReport)
                         .addGap(4, 4, 4)
                         .addComponent(cboReport, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -195,7 +259,8 @@ public class ReportForm extends javax.swing.JFrame {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(btnClear)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(lblRowCount)))
+                        .addComponent(lblRowCount))
+                    .addComponent(ScrollPane, javax.swing.GroupLayout.DEFAULT_SIZE, 494, Short.MAX_VALUE))
                 .addContainerGap())
         );
 
@@ -216,7 +281,7 @@ public class ReportForm extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void cboReportActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cboReportActionPerformed
-        // TODO add your handling code here:
+        updateInputs();
     }//GEN-LAST:event_cboReportActionPerformed
 
     private void txtFromActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtFromActionPerformed
@@ -232,12 +297,39 @@ public class ReportForm extends javax.swing.JFrame {
     }//GEN-LAST:event_cboProductActionPerformed
 
     private void btnGenerateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnGenerateActionPerformed
-        // TODO add your handling code here:
+        try {
+            LocalDate from = readDate(txtFrom.getText(), "From");
+            LocalDate to = readDate(txtTo.getText(), "To");
+            ReportTable report;
+            switch (cboReport.getSelectedIndex()) {
+                case 0: report = reportService.receivingReport(from, to); break;
+                case 1: report = reportService.issuanceReport(from, to); break;
+                case 2: report = reportService.adjustmentReport(from, to); break;
+                case 3: report = reportService.stockOnHandReport(); break;
+                default:
+                    Product product = (Product) cboProduct.getSelectedItem();
+                    int productId = product == null ? 0 : product.getProductId();
+                    report = reportService.stockCardReport(productId, from, to);
+            }
+            tblReport.setModel(report.toTableModel());
+            lblTitle.setText(report.getTitle());
+            lblRowCount.setText(report.getRows().size() + " row(s)");
+        } catch (ServiceException ex) {
+            JOptionPane.showMessageDialog(this, ex.getMessage());
+        }
     }//GEN-LAST:event_btnGenerateActionPerformed
 
     private void btnClearActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnClearActionPerformed
-        // TODO add your handling code here:
+        txtFrom.setText("");
+        txtTo.setText("");
+        tblReport.setModel(new javax.swing.table.DefaultTableModel());
+        lblRowCount.setText("");
+        lblTitle.setText("Inventory Reports");
     }//GEN-LAST:event_btnClearActionPerformed
+
+    private void btnCloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCloseActionPerformed
+        dispose();
+    }//GEN-LAST:event_btnCloseActionPerformed
 
     /**
      * @param args the command line arguments
@@ -267,11 +359,13 @@ public class ReportForm extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JScrollPane ScrollPane;
     private javax.swing.JButton btnClear;
+    private javax.swing.JButton btnClose;
     private javax.swing.JButton btnGenerate;
     private javax.swing.JComboBox<String> cboProduct;
     private javax.swing.JComboBox<String> cboReport;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
+    private javax.swing.JPanel jPanel3;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JLabel lblDate;
     private javax.swing.JLabel lblProduct;
